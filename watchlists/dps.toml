@@ -1,0 +1,150 @@
+# Watchlist for mobile & industrial hydraulics / electrification market monitoring.
+# Entities are public companies commonly named as suppliers or machine OEMs in this
+# market. Edit freely - the tool only uses these names to tag findings.
+
+[company]
+name = "Danfoss Power Solutions"
+
+[settings]
+min_score = 3.0
+max_per_document = 8
+
+# ---- Competitors (components & systems) ----
+[[entities]]
+name = "Bosch Rexroth"
+aliases = ["Rexroth"]
+role = "competitor"
+
+[[entities]]
+name = "Parker Hannifin"
+aliases = ["Parker"]
+role = "competitor"
+
+[[entities]]
+name = "Bucher Hydraulics"
+aliases = ["Bucher Industries"]
+role = "competitor"
+
+[[entities]]
+name = "Kawasaki"
+aliases = ["Kawasaki Precision Machinery", "Kawasaki Heavy Industries"]
+role = "competitor"
+
+[[entities]]
+name = "Linde Hydraulics"
+aliases = []
+role = "competitor"
+
+[[entities]]
+name = "HAWE"
+aliases = ["HAWE Hydraulik"]
+role = "competitor"
+
+# ---- Customers (machine OEMs) ----
+[[entities]]
+name = "Deere"
+aliases = ["John Deere", "Deere & Company"]
+role = "customer"
+
+[[entities]]
+name = "CNH"
+aliases = ["CNH Industrial", "Case IH", "New Holland"]
+role = "customer"
+
+[[entities]]
+name = "AGCO"
+aliases = ["Fendt", "Massey Ferguson"]
+role = "customer"
+
+[[entities]]
+name = "Caterpillar"
+aliases = ["Cat Inc."]
+role = "customer"
+
+[[entities]]
+name = "Komatsu"
+aliases = []
+role = "customer"
+
+[[entities]]
+name = "Volvo CE"
+aliases = ["Volvo Construction Equipment"]
+role = "customer"
+
+[[entities]]
+name = "Liebherr"
+aliases = []
+role = "customer"
+
+[[entities]]
+name = "JCB"
+aliases = []
+role = "customer"
+
+[[entities]]
+name = "Danfoss"
+aliases = ["Danfoss Power Solutions", "Danfoss A/S"]
+role = "own"
+
+# ---- Themes ----
+[[themes]]
+name = "Electrification"
+keywords = ["electrification", "electrified", "electric", "battery", "e-drive", "eDrive", "electric motor", "inverter", "zero-emission", "hybrid"]
+implication = "Shifts content per machine from hydraulic toward electric drivetrain components; check pace against our electrification roadmap."
+
+[[themes]]
+name = "Agriculture demand"
+keywords = ["agriculture", "agricultural", "farm", "farmers", "tractor", "tractors", "combine", "harvester", "crop prices"]
+implication = "Agriculture is a large end market for mobile hydraulics; a change here moves near-term volumes and the production plan."
+
+[[themes]]
+name = "Construction & mining demand"
+keywords = ["construction", "construction equipment", "excavator", "excavators", "loader", "loaders", "mining", "infrastructure", "rental"]
+implication = "Signals for construction/mining machine builds - compare with our order intake and regional volume assumptions."
+
+[[themes]]
+name = "Data centers"
+keywords = ["data center", "data centers", "data centre", "data centres", "liquid cooling", "cooling", "hyperscaler"]
+implication = "Growing non-traditional market for fluid conveyance and couplings; track capacity and competitive entries."
+
+[[themes]]
+name = "M&A / portfolio"
+priority = 2
+keywords = ["acquisition", "acquire", "acquired", "acquires", "divest", "divestment", "merger", "stake", "joint venture"]
+implication = "Changes competitive landscape and portfolio breadth; assess overlap with our product lines and customers."
+
+[[themes]]
+name = "Capacity & footprint"
+keywords = ["plant", "factory", "production capacity", "capacity", "facility", "nearshoring", "relocate", "headcount", "restructuring"]
+implication = "Footprint moves change cost position and lead times in that region; relevant for competitive and supply-chain comparisons."
+
+[[themes]]
+name = "Pricing & costs"
+keywords = ["pricing", "price increase", "prices", "tariff", "tariffs", "steel", "input costs", "margin", "inflation"]
+implication = "Affects relative price positioning and margin pressure across the industry."
+
+[[themes]]
+name = "Autonomy & software"
+keywords = ["autonomy", "autonomous", "software", "connectivity", "telematics", "machine control", "automation", "digital"]
+implication = "Raises the value of controls, software and sensors relative to pure hardware; relevant for system-level offerings."
+
+# ---- Signal types (what kind of statement it is) ----
+[[signals]]
+name = "Outlook / guidance"
+keywords = ["outlook", "guidance", "expects", "expected", "forecast", "anticipates", "projects", "full-year"]
+
+[[signals]]
+name = "Results"
+keywords = ["sales", "revenue", "order intake", "orders", "backlog", "organic growth", "EBITA", "EBIT", "profit", "declined", "increased", "decreased"]
+
+[[signals]]
+name = "Deal"
+keywords = ["acquisition", "acquired", "agreement", "partnership", "joint venture", "signed"]
+
+[[signals]]
+name = "Launch"
+keywords = ["launch", "launched", "introduces", "introduced", "unveiled", "new platform", "new product"]
+
+[[signals]]
+name = "Investment"
+keywords = ["invest", "investment", "capex", "opening", "expansion", "new plant", "build"]

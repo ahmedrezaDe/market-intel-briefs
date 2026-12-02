@@ -1,0 +1,413 @@
+{
+  "run_date": "2026-12-01",
+  "documents": [
+    {
+      "doc_id": "kestrel-machinery-investor-update",
+      "title": "Kestrel Machinery - Investor Update, November 2026",
+      "file": "kestrel_machinery_investor_update.txt"
+    },
+    {
+      "doc_id": "northwind-hydraulics-q3-2026",
+      "title": "Northwind Hydraulics - Q3 2026 Interim Report",
+      "file": "northwind_hydraulics_q3_2026.txt"
+    },
+    {
+      "doc_id": "trade-press-roundup",
+      "title": "Off-Highway Weekly - Industry Round-up",
+      "file": "trade_press_roundup.txt"
+    }
+  ],
+  "findings": [
+    {
+      "entity": "Northwind Hydraulics",
+      "theme": "M&A / portfolio",
+      "signal": "Deal",
+      "claim": "Northwind signed an agreement to acquire a 60% stake in a Finnish inverter specialist, strengthening its electrification software and power electronics capabilities.",
+      "quote": "Northwind signed an agreement to acquire a 60% stake in a Finnish inverter specialist, strengthening its electrification software and power electronics capabilities.",
+      "doc_id": "northwind-hydraulics-q3-2026",
+      "page": 2,
+      "implication": "Changes competitive landscape and portfolio breadth; assess overlap with our product lines and customers.",
+      "score": 11.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 2"
+      ],
+      "is_new": true,
+      "key": "32f55487dc79"
+    },
+    {
+      "entity": "Northwind Hydraulics",
+      "theme": "Agriculture demand",
+      "signal": "Results",
+      "claim": "Organic sales in the agriculture segment decreased by 11% as farmers continued to postpone tractor and combine purchases.",
+      "quote": "Organic sales in the agriculture segment decreased by 11% as farmers continued to postpone tractor and combine purchases.",
+      "doc_id": "northwind-hydraulics-q3-2026",
+      "page": 1,
+      "implication": "Agriculture is a large end market for mobile hydraulics; a change here moves near-term volumes and the production plan.",
+      "score": 10.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "71a91ec7078d"
+    },
+    {
+      "entity": "Coolline Systems",
+      "theme": "Data centers",
+      "signal": "Investment",
+      "claim": "Coolline Systems announced an investment of USD 80 million to triple production capacity for quick-disconnect couplings used in data center liquid cooling.",
+      "quote": "Coolline Systems announced an investment of USD 80 million to triple production capacity for quick-disconnect couplings used in data center liquid cooling.",
+      "doc_id": "trade-press-roundup",
+      "page": 1,
+      "implication": "Growing non-traditional market for fluid conveyance and couplings; track capacity and competitive entries.",
+      "score": 9.5,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "16958536efa4"
+    },
+    {
+      "entity": "Kestrel Machinery",
+      "theme": "Construction & mining demand",
+      "signal": "Results",
+      "claim": "Kestrel Machinery's order backlog for excavators and wheel loaders increased by 12% year on year at the end of October.",
+      "quote": "Kestrel Machinery's order backlog for excavators and wheel loaders increased by 12% year on year at the end of October.",
+      "doc_id": "kestrel-machinery-investor-update",
+      "page": 1,
+      "implication": "Signals for construction/mining machine builds - compare with our order intake and regional volume assumptions.",
+      "score": 9.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "b20389d18dd6"
+    },
+    {
+      "entity": "Kestrel Machinery",
+      "theme": "Autonomy & software",
+      "signal": "Outlook / guidance",
+      "claim": "Kestrel expects software and connectivity services to account for 5% of revenue by 2030.",
+      "quote": "Kestrel expects software and connectivity services to account for 5% of revenue by 2030.",
+      "doc_id": "kestrel-machinery-investor-update",
+      "page": 2,
+      "implication": "Raises the value of controls, software and sensors relative to pure hardware; relevant for system-level offerings.",
+      "score": 9.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 2"
+      ],
+      "is_new": true,
+      "key": "8b4c6873e1ee"
+    },
+    {
+      "entity": "Northwind Hydraulics",
+      "theme": "Pricing & costs",
+      "signal": "Outlook / guidance",
+      "claim": "Management expects construction and mining demand to remain stable and announced a price increase of 3-4% on most hydraulic products from January 2027 to offset higher steel and tariff costs.",
+      "quote": "Management expects construction and mining demand to remain stable and announced a price increase of 3-4% on most hydraulic products from January 2027 to offset higher steel and tariff costs.",
+      "doc_id": "northwind-hydraulics-q3-2026",
+      "page": 3,
+      "implication": "Affects relative price positioning and margin pressure across the industry.",
+      "score": 8.5,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 3"
+      ],
+      "is_new": true,
+      "key": "aab381754624"
+    },
+    {
+      "entity": "Market",
+      "theme": "Pricing & costs",
+      "signal": "Results",
+      "claim": "Several suppliers reported that new steel tariffs have increased input costs for hydraulic cylinders by 6-8% since the start of the year.",
+      "quote": "Several suppliers reported that new steel tariffs have increased input costs for hydraulic cylinders by 6-8% since the start of the year.",
+      "doc_id": "trade-press-roundup",
+      "page": 1,
+      "implication": "Affects relative price positioning and margin pressure across the industry.",
+      "score": 8.5,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "d32ed09256d5"
+    },
+    {
+      "entity": "Northwind Hydraulics",
+      "theme": "Construction & mining demand",
+      "signal": "Results",
+      "claim": "Sales to construction equipment customers increased by 6%, supported by infrastructure spending in North America.",
+      "quote": "Sales to construction equipment customers increased by 6%, supported by infrastructure spending in North America.",
+      "doc_id": "northwind-hydraulics-q3-2026",
+      "page": 1,
+      "implication": "Signals for construction/mining machine builds - compare with our order intake and regional volume assumptions.",
+      "score": 8.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "0d7bb269c59b"
+    },
+    {
+      "entity": "Kestrel Machinery",
+      "theme": "Autonomy & software",
+      "signal": "Launch",
+      "claim": "The company also introduced a new machine control and telematics software package, which supports semi-autonomous grading and remote diagnostics.",
+      "quote": "The company also introduced a new machine control and telematics software package, which supports semi-autonomous grading and remote diagnostics.",
+      "doc_id": "kestrel-machinery-investor-update",
+      "page": 2,
+      "implication": "Raises the value of controls, software and sensors relative to pure hardware; relevant for system-level offerings.",
+      "score": 7.5,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 2"
+      ],
+      "is_new": true,
+      "key": "804d12666336"
+    },
+    {
+      "entity": "Northwind Hydraulics",
+      "theme": "Capacity & footprint",
+      "signal": "Investment",
+      "claim": "To reduce lead times for North American OEMs, Northwind will open a new plant in Monterrey, Mexico, with production capacity for 150,000 pumps per year from 2028.",
+      "quote": "To reduce lead times for North American OEMs, Northwind will open a new plant in Monterrey, Mexico, with production capacity for 150,000 pumps per year from 2028.",
+      "doc_id": "northwind-hydraulics-q3-2026",
+      "page": 2,
+      "implication": "Footprint moves change cost position and lead times in that region; relevant for competitive and supply-chain comparisons.",
+      "score": 7.5,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 2"
+      ],
+      "is_new": true,
+      "key": "d6a7cede71fa"
+    },
+    {
+      "entity": "Kestrel Machinery",
+      "theme": "Construction & mining demand",
+      "signal": "Outlook / guidance",
+      "claim": "Kestrel expects its mining sales to increase by around 8% in 2027, driven by copper and lithium projects in South America and Australia.",
+      "quote": "Kestrel expects its mining sales to increase by around 8% in 2027, driven by copper and lithium projects in South America and Australia.",
+      "doc_id": "kestrel-machinery-investor-update",
+      "page": 1,
+      "implication": "Signals for construction/mining machine builds - compare with our order intake and regional volume assumptions.",
+      "score": 7.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "5a9d48914b3c"
+    },
+    {
+      "entity": "Coolline Systems",
+      "theme": "Data centers",
+      "signal": "Development",
+      "claim": "Coolline expands liquid cooling capacity for data centers",
+      "quote": "Coolline expands liquid cooling capacity for data centers",
+      "doc_id": "trade-press-roundup",
+      "page": 1,
+      "implication": "Growing non-traditional market for fluid conveyance and couplings; track capacity and competitive entries.",
+      "score": 7.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "4837a4a23171"
+    },
+    {
+      "entity": "Northwind Hydraulics",
+      "theme": "Electrification",
+      "signal": "Launch",
+      "claim": "During the quarter Northwind launched its new electrified pump platform, which combines a variable-speed electric motor with an axial piston pump for battery-electric compact machines.",
+      "quote": "During the quarter Northwind launched its new electrified pump platform, which combines a variable-speed electric motor with an axial piston pump for battery-electric compact machines.",
+      "doc_id": "northwind-hydraulics-q3-2026",
+      "page": 2,
+      "implication": "Shifts content per machine from hydraulic toward electric drivetrain components; check pace against our electrification roadmap.",
+      "score": 6.5,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 2"
+      ],
+      "is_new": true,
+      "key": "a53fb7afd766"
+    },
+    {
+      "entity": "Kestrel Machinery",
+      "theme": "Construction & mining demand",
+      "signal": "Development",
+      "claim": "Kestrel plans to offer battery-electric versions of 30% of its compact excavator and loader range by 2028, up from 10% today.",
+      "quote": "Kestrel plans to offer battery-electric versions of 30% of its compact excavator and loader range by 2028, up from 10% today.",
+      "doc_id": "kestrel-machinery-investor-update",
+      "page": 2,
+      "implication": "Signals for construction/mining machine builds - compare with our order intake and regional volume assumptions.",
+      "score": 6.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 2"
+      ],
+      "is_new": true,
+      "key": "ba72b70306aa"
+    },
+    {
+      "entity": "Northwind Hydraulics",
+      "theme": "M&A / portfolio",
+      "signal": "Outlook / guidance",
+      "claim": "The acquisition is expected to close in Q1 2027.",
+      "quote": "The acquisition is expected to close in Q1 2027.",
+      "doc_id": "northwind-hydraulics-q3-2026",
+      "page": 2,
+      "implication": "Changes competitive landscape and portfolio breadth; assess overlap with our product lines and customers.",
+      "score": 6.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 2"
+      ],
+      "is_new": true,
+      "key": "94ec73b56e15"
+    },
+    {
+      "entity": "Arden Agri",
+      "theme": "Agriculture demand",
+      "signal": "Development",
+      "claim": "The company cited low crop prices and high interest rates, which continue to weigh on farm income.",
+      "quote": "The company cited low crop prices and high interest rates, which continue to weigh on farm income.",
+      "doc_id": "trade-press-roundup",
+      "page": 1,
+      "implication": "Agriculture is a large end market for mobile hydraulics; a change here moves near-term volumes and the production plan.",
+      "score": 6.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "659eef3067b0"
+    },
+    {
+      "entity": "Coolline Systems",
+      "theme": "Data centers",
+      "signal": "Outlook / guidance",
+      "claim": "The company said orders from hyperscaler projects in North America doubled in the first nine months of 2026.",
+      "quote": "The company said orders from hyperscaler projects in North America doubled in the first nine months of 2026.",
+      "doc_id": "trade-press-roundup",
+      "page": 1,
+      "implication": "Growing non-traditional market for fluid conveyance and couplings; track capacity and competitive entries.",
+      "score": 6.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "e34c20d0a856"
+    },
+    {
+      "entity": "Arden Agri",
+      "theme": "Agriculture demand",
+      "signal": "Outlook / guidance",
+      "claim": "Arden expects agricultural equipment demand in Europe to decline by 5-10% in 2027.",
+      "quote": "Arden expects agricultural equipment demand in Europe to decline by 5-10% in 2027.",
+      "doc_id": "trade-press-roundup",
+      "page": 1,
+      "implication": "Agriculture is a large end market for mobile hydraulics; a change here moves near-term volumes and the production plan.",
+      "score": 5.5,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "3884244981b8"
+    },
+    {
+      "entity": "Kestrel Machinery",
+      "theme": "Construction & mining demand",
+      "signal": "Outlook / guidance",
+      "claim": "Dealer inventories in Europe have normalised after eighteen months of destocking, and the company expects construction equipment retail demand in Europe to grow by 2-4% in 2027.",
+      "quote": "Dealer inventories in Europe have normalised after eighteen months of destocking, and the company expects construction equipment retail demand in Europe to grow by 2-4% in 2027.",
+      "doc_id": "kestrel-machinery-investor-update",
+      "page": 1,
+      "implication": "Signals for construction/mining machine builds - compare with our order intake and regional volume assumptions.",
+      "score": 4.5,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "43f004581447"
+    },
+    {
+      "entity": "Northwind Hydraulics",
+      "theme": "Pricing & costs",
+      "signal": "Results",
+      "claim": "The company's adjusted EBITA margin was 13.2%, down from 14.0% a year earlier, mainly due to under-absorption in European plants.",
+      "quote": "The company's adjusted EBITA margin was 13.2%, down from 14.0% a year earlier, mainly due to under-absorption in European plants.",
+      "doc_id": "northwind-hydraulics-q3-2026",
+      "page": 1,
+      "implication": "Affects relative price positioning and margin pressure across the industry.",
+      "score": 4.5,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "4d07344e89ee"
+    },
+    {
+      "entity": "Arden Agri",
+      "theme": "Agriculture demand",
+      "signal": "Development",
+      "claim": "Arden Agri said it will reduce tractor production at its two European plants by a further 15% in the first quarter of 2027.",
+      "quote": "Arden Agri said it will reduce tractor production at its two European plants by a further 15% in the first quarter of 2027.",
+      "doc_id": "trade-press-roundup",
+      "page": 1,
+      "implication": "Agriculture is a large end market for mobile hydraulics; a change here moves near-term volumes and the production plan.",
+      "score": 4.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "ae3da73dd8b8"
+    },
+    {
+      "entity": "Kestrel Machinery",
+      "theme": "Construction & mining demand",
+      "signal": "Development",
+      "claim": "Kestrel Machinery is an invented construction equipment maker used to demonstrate this tool.",
+      "quote": "Kestrel Machinery is an invented construction equipment maker used to demonstrate this tool.",
+      "doc_id": "kestrel-machinery-investor-update",
+      "page": 1,
+      "implication": "Signals for construction/mining machine builds - compare with our order intake and regional volume assumptions.",
+      "score": 3.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "6ee4123e135d"
+    },
+    {
+      "entity": "Arden Agri",
+      "theme": "Agriculture demand",
+      "signal": "Development",
+      "claim": "Arden Agri cuts tractor production again",
+      "quote": "Arden Agri cuts tractor production again",
+      "doc_id": "trade-press-roundup",
+      "page": 1,
+      "implication": "Agriculture is a large end market for mobile hydraulics; a change here moves near-term volumes and the production plan.",
+      "score": 3.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "6ffca63656ff"
+    }
+  ]
+}

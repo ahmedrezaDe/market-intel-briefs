@@ -1,0 +1,23 @@
+Northwind Hydraulics - Q3 2026 Interim Report
+
+FICTIONAL SAMPLE DOCUMENT. Northwind Hydraulics is an invented company used to demonstrate this tool. None of the figures below are real.
+
+Highlights for the third quarter
+
+Northwind Hydraulics reported sales of EUR 612 million in the third quarter, a decline of 4% compared with the same quarter last year. Organic sales in the agriculture segment decreased by 11% as farmers continued to postpone tractor and combine purchases. Sales to construction equipment customers increased by 6%, supported by infrastructure spending in North America.
+
+Order intake rose to EUR 655 million, giving a book-to-bill ratio of 1.07, the first ratio above one in six quarters. The company's adjusted EBITA margin was 13.2%, down from 14.0% a year earlier, mainly due to under-absorption in European plants.
+
+Strategy and portfolio
+
+During the quarter Northwind launched its new electrified pump platform, which combines a variable-speed electric motor with an axial piston pump for battery-electric compact machines. The company said the platform reduces energy consumption by up to 40% in typical excavator duty cycles.
+
+Northwind signed an agreement to acquire a 60% stake in a Finnish inverter specialist, strengthening its electrification software and power electronics capabilities. The acquisition is expected to close in Q1 2027.
+
+To reduce lead times for North American OEMs, Northwind will open a new plant in Monterrey, Mexico, with production capacity for 150,000 pumps per year from 2028. At the same time, the company plans to relocate valve assembly from one German facility to Poland.
+
+Outlook
+
+Northwind now expects full-year 2026 sales of EUR 2.4-2.5 billion, compared with the previous guidance of EUR 2.5-2.7 billion. The lower outlook reflects continued weakness in agriculture, where the company does not expect a recovery before the second half of 2027.
+
+Management expects construction and mining demand to remain stable and announced a price increase of 3-4% on most hydraulic products from January 2027 to offset higher steel and tariff costs.

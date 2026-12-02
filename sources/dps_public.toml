@@ -1,0 +1,19 @@
+# Public sources to download with `mibrief fetch -s sources/dps_public.toml -d data/raw`.
+# Add competitor and customer investor-relations PDFs here (quarterly results,
+# annual reports, press releases). Only use publicly available documents.
+
+[[sources]]
+name = "Danfoss Annual Report 2025 press release"
+url = "https://via.ritzau.dk/ir-files/13560641/14815153/17292/ENG%20-%20AR25%20Press%20release.pdf"
+
+[[sources]]
+name = "Danfoss Annual Report 2025"
+url = "https://assets.danfoss.com/documents/latest/579092/AH553954278717en-000101.pdf"
+
+[[sources]]
+name = "Danfoss H1 2026 results"
+url = "https://www.danfoss.com/en/about-danfoss/news/cf/our-h1-2026-results-are-out/"
+
+[[sources]]
+name = "Danfoss 2025 results news"
+url = "https://www.danfoss.com/en/about-danfoss/news/cf/financial-performance-strengthening-with-record-high-cash-flow/"

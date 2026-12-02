@@ -1,0 +1,27 @@
+# Demo watchlist for the fictional sample documents in examples/docs.
+# Themes and signals are inherited from the real watchlist; only the
+# (fictional) entities differ.
+extends = "../watchlists/dps.toml"
+
+[company]
+name = "Danfoss Power Solutions"
+
+[[entities]]
+name = "Northwind Hydraulics"
+aliases = ["Northwind"]
+role = "competitor"
+
+[[entities]]
+name = "Kestrel Machinery"
+aliases = ["Kestrel"]
+role = "customer"
+
+[[entities]]
+name = "Arden Agri"
+aliases = ["Arden"]
+role = "customer"
+
+[[entities]]
+name = "Coolline Systems"
+aliases = ["Coolline"]
+role = "competitor"
