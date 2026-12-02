@@ -183,3 +183,38 @@ def test_cli_end_to_end(tmp_path):
     assert wb["Findings"].max_row > 5
     data = json.loads((tmp_path / "findings.json").read_text())
     assert all("key" in f for f in data["findings"])
+
+
+# ---------- real-PDF noise (patterns seen in actual annual reports) ----------
+
+@pytest.mark.parametrize("junk", [
+    "EURm 2024 2025 Sale and acquisition of shares and other securities 1 3 Purchase of shares -2 Increase 1",
+    "Sales Operational EBITA margin Sales Operational EBITA margin Sales Operational EBITA margin Danfoss",
+    "Danfoss Saginomiya Sp. z.o.o. - 50% (joint venture) Elektronika S.A. - 50% (joint venture) Romania Danfoss S.r.l.",
+    "36% Americas 40% Europe 24% Asia Pacific EUR 9.4b Global sales 39,353 Employees worldwide",
+    "Contents 107 General basis for preparation of the sustainability statement 108 Consolidated ESG statement 109",
+    "2 Baseline 2019 has been recalculated to include the acquisition of a company with eight factories.",
+    "Share of sales: 34% Energy-efficient heating and cooling solutions for industrial applications.",
+])
+def test_table_and_layout_text_is_rejected(junk):
+    from mibrief.extract import looks_like_prose
+    assert not looks_like_prose(junk)
+
+
+def test_real_sentences_are_kept():
+    from mibrief.extract import looks_like_prose
+    assert looks_like_prose("Global data center sales reached approximately 7% of our total sales, almost doubling year-on-year.")
+    assert looks_like_prose("Sales increased 18% to a record $6.0 billion; organic sales increased 11.5%; acquisitions added 7%")
+
+
+def test_same_deal_told_twice_is_one_story(wl):
+    from mibrief.extract import _same_story
+    a = Finding("Market", "M&A / portfolio", "Deal", "x", "We completed the acquisition of Filtration Group Corporation.", "d", 1)
+    b = Finding("Market", "M&A / portfolio", "Deal", "x", "Margin includes expenses related to the Filtration Group acquisition.", "d", 2)
+    assert _same_story(a, b, wl)
+
+
+def test_generic_theme_is_only_a_fallback(tmp_path, wl):
+    doc = Document("d", "Doc", "d.txt", [Page(1, "Coolline sales to data center customers doubled, and sales growth was strong across all regions.")])
+    findings = extract_findings([doc], wl)
+    assert findings and findings[0].theme == "Data centers"

@@ -33,7 +33,8 @@ def load_document(path: str | Path) -> Document:
         pages, title = _read_html(path)
     else:
         pages, title = _read_text(path)
-    return Document(doc_id=_slug(path.stem), title=title or path.stem, path=str(path), pages=pages)
+    fallback = re.sub(r"[-_]+", " ", path.stem).strip().capitalize()
+    return Document(doc_id=_slug(path.stem), title=title or fallback, path=str(path), pages=pages)
 
 
 def _slug(name: str) -> str:

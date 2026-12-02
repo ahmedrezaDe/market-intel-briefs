@@ -1,0 +1,362 @@
+{
+  "run_date": "2026-12-02",
+  "documents": [
+    {
+      "doc_id": "danfoss-annual-report-2025-press-release",
+      "title": "Danfoss annual report 2025 press release",
+      "file": "danfoss-annual-report-2025-press-release.pdf"
+    },
+    {
+      "doc_id": "danfoss-annual-report-2025",
+      "title": "Danfoss annual report 2025",
+      "file": "danfoss-annual-report-2025.pdf"
+    },
+    {
+      "doc_id": "parker-hannifin-q1-fy2027-results",
+      "title": "Parker Hannifin Corporation Fiscal 2027 First Quarter Earnings Release",
+      "file": "parker-hannifin-q1-fy2027-results.pdf"
+    }
+  ],
+  "findings": [
+    {
+      "entity": "Danfoss",
+      "theme": "M&A / portfolio",
+      "signal": "Deal",
+      "claim": "In 2025, our Danfoss Power Solutions segment acquired hose fittings manufacturer Hydro Holding, strengthening our leading position in fluid conveyance for mobile and industrial hydraulics as well as data centers.",
+      "quote": "In 2025, our Danfoss Power Solutions segment acquired hose fittings manufacturer Hydro Holding, strengthening our leading position in fluid conveyance for mobile and industrial hydraulics as well as data centers.",
+      "doc_id": "danfoss-annual-report-2025-press-release",
+      "page": 2,
+      "implication": "Changes competitive landscape and portfolio breadth; assess overlap with our product lines and customers.",
+      "score": 7.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 2"
+      ],
+      "is_new": true,
+      "key": "0b1f78928a6c"
+    },
+    {
+      "entity": "Danfoss",
+      "theme": "Electrification",
+      "signal": "Results",
+      "claim": "With 2025 sales of EUR 9.4b and an operational EBITA margin of 12.9% we performed within our guided range.1 In 2025, we concluded that the Automotive Electrification business is not core for Danfoss moving Our performance in Asia improved throughout the year, driven by China which saw 13% growth.",
+      "quote": "With 2025 sales of EUR 9.4b and an operational EBITA margin of 12.9% we performed within our guided range.1 In 2025, we concluded that the Automotive Electrification business is not core for Danfoss moving Our performance in Asia improved throughout the year, driven by China which saw 13% growth.",
+      "doc_id": "danfoss-annual-report-2025",
+      "page": 128,
+      "implication": "Shifts content per machine from hydraulic toward electric drivetrain components; check pace against our electrification roadmap.",
+      "score": 7.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 128"
+      ],
+      "is_new": true,
+      "key": "fb97f9655a57"
+    },
+    {
+      "entity": "Parker Hannifin",
+      "theme": "M&A / portfolio",
+      "signal": "Deal",
+      "claim": "We are pleased to have completed the acquisition of Filtration Group Corporation, significantly expanding our filtration offering and aftermarket business and are excited to welcome these talented team members to Parker.",
+      "quote": "We are pleased to have completed the acquisition of Filtration Group Corporation, significantly expanding our filtration offering and aftermarket business and are excited to welcome these talented team members to Parker.",
+      "doc_id": "parker-hannifin-q1-fy2027-results",
+      "page": 1,
+      "implication": "Changes competitive landscape and portfolio breadth; assess overlap with our product lines and customers.",
+      "score": 6.5,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "0adbdec4d66c"
+    },
+    {
+      "entity": "Danfoss",
+      "theme": "Agriculture demand",
+      "signal": "Results",
+      "claim": "Danfoss Power Solutions also experienced strong demand from data centers in North America, but this was offset by the negative impact from the downturn in the agricultural market, resulting in a negative sales growth of 2% in Danfoss Power Solutions.",
+      "quote": "Danfoss Power Solutions also experienced strong demand from data centers in North America, but this was offset by the negative impact from the downturn in the agricultural market, resulting in a negative sales growth of 2% in Danfoss Power Solutions.",
+      "doc_id": "danfoss-annual-report-2025-press-release",
+      "page": 1,
+      "implication": "Agriculture is a large end market for mobile hydraulics; a change here moves near-term volumes and the production plan.",
+      "score": 6.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "4ab570d65119"
+    },
+    {
+      "entity": "Danfoss",
+      "theme": "Data centers",
+      "signal": "Results",
+      "claim": "Global data center sales reached approximately 7% of our total sales, almost doubling year-on-year.",
+      "quote": "Global data center sales reached approximately 7% of our total sales, almost doubling year-on-year.",
+      "doc_id": "danfoss-annual-report-2025-press-release",
+      "page": 2,
+      "implication": "Growing non-traditional market for fluid conveyance and couplings; track capacity and competitive entries.",
+      "score": 6.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 2"
+      ],
+      "is_new": true,
+      "key": "0f5903b958ca"
+    },
+    {
+      "entity": "Danfoss",
+      "theme": "Autonomy & software",
+      "signal": "Investment",
+      "claim": "Strong digital backbone in place We continued to realize the benefits of our significant investment in our digital infrastructure, clean data, and automated processes.",
+      "quote": "Strong digital backbone in place We continued to realize the benefits of our significant investment in our digital infrastructure, clean data, and automated processes.",
+      "doc_id": "danfoss-annual-report-2025-press-release",
+      "page": 2,
+      "implication": "Raises the value of controls, software and sensors relative to pure hardware; relevant for system-level offerings.",
+      "score": 6.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 2"
+      ],
+      "is_new": true,
+      "key": "b989a45554b8"
+    },
+    {
+      "entity": "Danfoss",
+      "theme": "Agriculture demand",
+      "signal": "Results",
+      "claim": "Danfoss Power Solutions delivered an organic growth of 3%, negatively influenced by the continued downturn within agriculture but positively impacted by the growth in data centers.",
+      "quote": "Danfoss Power Solutions delivered an organic growth of 3%, negatively influenced by the continued downturn within agriculture but positively impacted by the growth in data centers.",
+      "doc_id": "danfoss-annual-report-2025",
+      "page": 128,
+      "implication": "Agriculture is a large end market for mobile hydraulics; a change here moves near-term volumes and the production plan.",
+      "score": 6.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 128"
+      ],
+      "is_new": true,
+      "key": "ad8496750ff6"
+    },
+    {
+      "entity": "Danfoss",
+      "theme": "Data centers",
+      "signal": "Results",
+      "claim": "In North America, Danfoss Climate Solutions delivered 26% organic growth, driven by strong data center demand.",
+      "quote": "In North America, Danfoss Climate Solutions delivered 26% organic growth, driven by strong data center demand.",
+      "doc_id": "danfoss-annual-report-2025-press-release",
+      "page": 1,
+      "implication": "Growing non-traditional market for fluid conveyance and couplings; track capacity and competitive entries.",
+      "score": 5.5,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "c62f9b072b20"
+    },
+    {
+      "entity": "Danfoss",
+      "theme": "Electrification",
+      "signal": "Investment",
+      "claim": "Electrification We aim to build a leading position in full-electric and hybrid solutions.",
+      "quote": "Electrification We aim to build a leading position in full-electric and hybrid solutions.",
+      "doc_id": "danfoss-annual-report-2025",
+      "page": 29,
+      "implication": "Shifts content per machine from hydraulic toward electric drivetrain components; check pace against our electrification roadmap.",
+      "score": 5.5,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 29"
+      ],
+      "is_new": true,
+      "key": "22ae600d0759"
+    },
+    {
+      "entity": "Danfoss",
+      "theme": "Electrification",
+      "signal": "Development",
+      "claim": "Fleet electrification Electrification of transportation is a focus area for Danfoss - both from the perspective of being a solution provider for electric vehicles and charging infrastructure and as a member of the Climate Group's EV100.",
+      "quote": "Fleet electrification Electrification of transportation is a focus area for Danfoss - both from the perspective of being a solution provider for electric vehicles and charging infrastructure and as a member of the Climate Group's EV100.",
+      "doc_id": "danfoss-annual-report-2025",
+      "page": 67,
+      "implication": "Shifts content per machine from hydraulic toward electric drivetrain components; check pace against our electrification roadmap.",
+      "score": 5.5,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 67"
+      ],
+      "is_new": true,
+      "key": "47ba43a10ea4"
+    },
+    {
+      "entity": "Parker Hannifin",
+      "theme": "Financial performance",
+      "signal": "Results",
+      "claim": "Sales increased 18% to a record $6.0 billion; organic sales increased 11.5%; acquisitions added 7%",
+      "quote": "Sales increased 18% to a record $6.0 billion; organic sales increased 11.5%; acquisitions added 7%",
+      "doc_id": "parker-hannifin-q1-fy2027-results",
+      "page": 1,
+      "implication": "Benchmark for our own growth and margin; a competitor raising or cutting guidance hints at where the market is heading.",
+      "score": 5.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "bb1edd3c16e7"
+    },
+    {
+      "entity": "Parker Hannifin",
+      "theme": "Financial performance",
+      "signal": "Results",
+      "claim": "FY27 outlook increased for organic sales growth, adjusted segment operating margin, adjusted EPS and free cash flow \"Parker team members delivered an exceptional quarter of record performance and an impressive start to our fiscal year,\" said Jenny Parmentier, Chairman and Chief Executive Officer.",
+      "quote": "FY27 outlook increased for organic sales growth, adjusted segment operating margin, adjusted EPS and free cash flow \"Parker team members delivered an exceptional quarter of record performance and an impressive start to our fiscal year,\" said Jenny Parmentier, Chairman and Chief Executive Officer.",
+      "doc_id": "parker-hannifin-q1-fy2027-results",
+      "page": 1,
+      "implication": "Benchmark for our own growth and margin; a competitor raising or cutting guidance hints at where the market is heading.",
+      "score": 5.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "1b0e12796ec6"
+    },
+    {
+      "entity": "Parker Hannifin",
+      "theme": "Financial performance",
+      "signal": "Outlook / guidance",
+      "claim": "Fiscal 2027 Outlook The company has updated guidance for the fiscal year ending June 30, 2027, which now includes Filtration Group Corporation.",
+      "quote": "Fiscal 2027 Outlook The company has updated guidance for the fiscal year ending June 30, 2027, which now includes Filtration Group Corporation.",
+      "doc_id": "parker-hannifin-q1-fy2027-results",
+      "page": 1,
+      "implication": "Benchmark for our own growth and margin; a competitor raising or cutting guidance hints at where the market is heading.",
+      "score": 5.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "291100f45da0"
+    },
+    {
+      "entity": "Parker Hannifin",
+      "theme": "Financial performance",
+      "signal": "Results",
+      "claim": "Record sales with growth across all market verticals; Organic sales growth of 9%",
+      "quote": "Record sales with growth across all market verticals; Organic sales growth of 9%",
+      "doc_id": "parker-hannifin-q1-fy2027-results",
+      "page": 2,
+      "implication": "Benchmark for our own growth and margin; a competitor raising or cutting guidance hints at where the market is heading.",
+      "score": 5.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 2"
+      ],
+      "is_new": true,
+      "key": "8b521fa0af6c"
+    },
+    {
+      "entity": "Parker Hannifin",
+      "theme": "Financial performance",
+      "signal": "Results",
+      "claim": "These returns reduced total net sales growth by 0.5% and are excluded from organic sales growth.",
+      "quote": "These returns reduced total net sales growth by 0.5% and are excluded from organic sales growth.",
+      "doc_id": "parker-hannifin-q1-fy2027-results",
+      "page": 5,
+      "implication": "Benchmark for our own growth and margin; a competitor raising or cutting guidance hints at where the market is heading.",
+      "score": 5.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 5"
+      ],
+      "is_new": true,
+      "key": "3693913ed5cf"
+    },
+    {
+      "entity": "Danfoss",
+      "theme": "Capacity & footprint",
+      "signal": "Investment",
+      "claim": "Strengthening our regional footprint With a CapEx of EUR 342 million, we further expanded our global factory footprint across the Americas, Europe, and Asia to better serve customers locally, increase competitiveness, and strengthen resilience.",
+      "quote": "Strengthening our regional footprint With a CapEx of EUR 342 million, we further expanded our global factory footprint across the Americas, Europe, and Asia to better serve customers locally, increase competitiveness, and strengthen resilience.",
+      "doc_id": "danfoss-annual-report-2025-press-release",
+      "page": 2,
+      "implication": "Footprint moves change cost position and lead times in that region; relevant for competitive and supply-chain comparisons.",
+      "score": 4.5,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 2"
+      ],
+      "is_new": true,
+      "key": "cce9e9205aa0"
+    },
+    {
+      "entity": "Parker Hannifin",
+      "theme": "Pricing & costs",
+      "signal": "Results",
+      "claim": "Additionally, adjusted net income, adjusted earnings per share and organic sales growth include an adjustment related to IEEPA tariff returns to customers, which returns we believe are discrete, non-operating items that are not indicative of our ongoing operations.",
+      "quote": "Additionally, adjusted net income, adjusted earnings per share and organic sales growth include an adjustment related to IEEPA tariff returns to customers, which returns we believe are discrete, non-operating items that are not indicative of our ongoing operations.",
+      "doc_id": "parker-hannifin-q1-fy2027-results",
+      "page": 3,
+      "implication": "Affects relative price positioning and margin pressure across the industry.",
+      "score": 4.5,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 3"
+      ],
+      "is_new": true,
+      "key": "fcb1ed9e642a"
+    },
+    {
+      "entity": "Danfoss",
+      "theme": "Financial performance",
+      "signal": "Results",
+      "claim": "Operational EBITA margin increased 0.4% points to 12.9%, with investments in innovation (R&D) increasing to 5.3% of sales.",
+      "quote": "Operational EBITA margin increased 0.4% points to 12.9%, with investments in innovation (R&D) increasing to 5.3% of sales.",
+      "doc_id": "danfoss-annual-report-2025-press-release",
+      "page": 1,
+      "implication": "Benchmark for our own growth and margin; a competitor raising or cutting guidance hints at where the market is heading.",
+      "score": 4.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "312af85a8243"
+    },
+    {
+      "entity": "Danfoss",
+      "theme": "Financial performance",
+      "signal": "Results",
+      "claim": "Our total sales were negatively impacted by a weakening US dollar rate, with an impact of -3%, while our regionalized manufacturing footprint ensured a limited impact on our EBITA margin.",
+      "quote": "Our total sales were negatively impacted by a weakening US dollar rate, with an impact of -3%, while our regionalized manufacturing footprint ensured a limited impact on our EBITA margin.",
+      "doc_id": "danfoss-annual-report-2025-press-release",
+      "page": 1,
+      "implication": "Benchmark for our own growth and margin; a competitor raising or cutting guidance hints at where the market is heading.",
+      "score": 4.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 1"
+      ],
+      "is_new": true,
+      "key": "d7ce5cf5d7ce"
+    },
+    {
+      "entity": "Parker Hannifin",
+      "theme": "Financial performance",
+      "signal": "Outlook / guidance",
+      "claim": "Often but not always, these statements may be identified from the use of forward-looking terminology such as \"anticipates,\" \"believes,\" \"may,\" \"should,\" \"could,\" \"expects,\" \"targets,\" \"is likely,\" \"will,\" or the negative of these terms and similar expressions, and may also include statements regarding future performance, orders, earnings projections, events or developments.",
+      "quote": "Often but not always, these statements may be identified from the use of forward-looking terminology such as \"anticipates,\" \"believes,\" \"may,\" \"should,\" \"could,\" \"expects,\" \"targets,\" \"is likely,\" \"will,\" or the negative of these terms and similar expressions, and may also include statements regarding future performance, orders, earnings projections, events or developments.",
+      "doc_id": "parker-hannifin-q1-fy2027-results",
+      "page": 3,
+      "implication": "Benchmark for our own growth and margin; a competitor raising or cutting guidance hints at where the market is heading.",
+      "score": 4.0,
+      "status": "VERIFIED",
+      "checks": [
+        "quote found on cited page 3"
+      ],
+      "is_new": true,
+      "key": "b46f8ce572f3"
+    }
+  ]
+}

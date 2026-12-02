@@ -65,7 +65,11 @@ mibrief run -i data/raw -w watchlists/dps.toml -o out/llm --engine llm
 
 The model's output is never trusted on its own. The tests include a case with a fake model that returns one correct claim, one claim with a changed number (11% → 15%) and one invented quote. Only the first is marked `VERIFIED`.
 
-## Example output (from the demo documents)
+## Example output
+
+**Real run:** [Danfoss 2025 annual report + press release and Parker Hannifin's Q1 FY2027 release](examples/real_danfoss/brief.md). I checked every headline against the PDFs.
+
+**Demo documents:**
 
 > 1. **Northwind Hydraulics · M&A / portfolio** (Deal) `NEW`
 >    Northwind signed an agreement to acquire a 60% stake in a Finnish inverter specialist, strengthening its electrification software and power electronics capabilities.
@@ -114,7 +118,7 @@ src/mibrief/
   history.py    NEW vs. already-seen findings
   report.py     Markdown, Excel and JSON output
   cli.py        `mibrief run` / `mibrief fetch`
-tests/          17 tests: text handling, extraction, verification, fake-LLM, end-to-end
+tests/          27 tests: text handling, real-PDF noise, extraction, verification, fake-LLM, end-to-end
 ```
 
 ## Design decisions
@@ -126,7 +130,7 @@ tests/          17 tests: text handling, extraction, verification, fake-LLM, end
 ## Limitations and next steps
 
 - Keyword scoring misses findings that are phrased indirectly. The LLM engine helps here, at the cost of an API call.
-- Tables inside PDFs are read as text. Figures that appear only in tables are weakly covered.
+- Tables inside PDFs are read as text. A prose filter drops table rows, repeated column headers, tables of contents and footnotes, so figures that appear only in tables are not covered.
 - Next: table extraction, a short "what changed since last month" section at the top, and a scheduled run that drops the brief into a shared folder.
 
 ## How I built it

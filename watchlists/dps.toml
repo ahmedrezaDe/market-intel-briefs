@@ -8,6 +8,20 @@ name = "Danfoss Power Solutions"
 [settings]
 min_score = 3.0
 max_per_document = 8
+# Pages and sentences that are accounting boilerplate rather than market news.
+ignore_pages_with = [
+    "Notes to the consolidated financial statements",
+    "Parent company financial statements",
+    "Consolidated statement of",
+    "Accounting policy",
+    "ESRS",
+    "EU Taxonomy",
+]
+ignore_sentences_with = [
+    "non-GAAP", "forward-looking statements", "this press release contains",
+    "accounting policy", "recognized in the consolidated",
+    "presented to allow investors", "note on orders",
+]
 
 # ---- Competitors (components & systems) ----
 [[entities]]
@@ -120,13 +134,19 @@ implication = "Footprint moves change cost position and lead times in that regio
 
 [[themes]]
 name = "Pricing & costs"
-keywords = ["pricing", "price increase", "prices", "tariff", "tariffs", "steel", "input costs", "margin", "inflation"]
+keywords = ["pricing", "price increase", "prices", "tariff", "tariffs", "steel", "input costs", "inflation"]
 implication = "Affects relative price positioning and margin pressure across the industry."
 
 [[themes]]
 name = "Autonomy & software"
 keywords = ["autonomy", "autonomous", "software", "connectivity", "telematics", "machine control", "automation", "digital"]
 implication = "Raises the value of controls, software and sensors relative to pure hardware; relevant for system-level offerings."
+
+[[themes]]
+name = "Financial performance"
+priority = -1
+keywords = ["sales", "organic growth", "EBITA", "operating margin", "segment operating margin", "earnings per share", "cash flow", "order rates", "orders", "guidance", "outlook"]
+implication = "Benchmark for our own growth and margin; a competitor raising or cutting guidance hints at where the market is heading."
 
 # ---- Signal types (what kind of statement it is) ----
 [[signals]]

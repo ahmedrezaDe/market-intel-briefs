@@ -39,6 +39,8 @@ class Watchlist:
     signals: list[Term]
     min_score: float = 3.0
     max_per_document: int = 8
+    ignore_pages_with: list[str] = field(default_factory=list)      # e.g. notes to the financial statements
+    ignore_sentences_with: list[str] = field(default_factory=list)  # e.g. non-GAAP disclaimers
 
     def aliases(self, entity_name: str) -> list[str]:
         for e in self.entities:
@@ -89,4 +91,6 @@ def load_watchlist(path: str | Path) -> Watchlist:
         signals=[Term(s["name"], s["keywords"]) for s in data.get("signals", [])],
         min_score=float(settings.get("min_score", 3.0)),
         max_per_document=int(settings.get("max_per_document", 8)),
+        ignore_pages_with=[s.lower() for s in settings.get("ignore_pages_with", [])],
+        ignore_sentences_with=[s.lower() for s in settings.get("ignore_sentences_with", [])],
     )

@@ -23,10 +23,23 @@ def rank(findings: list[Finding]) -> list[Finding]:
     return sorted(findings, key=lambda f: (order.get(f.status, 3), not f.is_new, -f.score))
 
 
+def diversify(ranked: list[Finding], top: int, n_docs: int) -> list[Finding]:
+    """Put a balanced set first, so one long report can't fill every headline slot."""
+    cap = max(2, -(-top // max(n_docs, 1)))
+    first, rest, per_doc = [], [], {}
+    for f in ranked:
+        if len(first) < top and per_doc.get(f.doc_id, 0) < cap:
+            first.append(f)
+            per_doc[f.doc_id] = per_doc.get(f.doc_id, 0) + 1
+        else:
+            rest.append(f)
+    return first + rest
+
+
 def write_markdown(path: Path, findings, docs, wl: Watchlist, run_date: str, top: int) -> None:
     titles = {d.doc_id: d.title for d in docs}
     counts = Counter(f.status for f in findings)
-    verified = [f for f in rank(findings) if f.status == VERIFIED]
+    verified = diversify([f for f in rank(findings) if f.status == VERIFIED], top, len(docs))
     review = [f for f in rank(findings) if f.status != VERIFIED]
     new_count = sum(f.is_new for f in findings)
 
